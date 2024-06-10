@@ -1,0 +1,1 @@
+Takes OPs list, assigns them a type, and then associated resources.
